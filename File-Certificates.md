@@ -9,7 +9,7 @@ Certificates help you make a more informed decision whether to download a file o
 
 1. Alice shares a file and issues a certificate for it.  
 2. Bob downloads the file from Alice and imports the certificate Allice issued.  
-3  Alice then goes offline.  
+3.  Alice then goes offline.  
 4. Charlie comes online and searches for the same file.  Bob returns a search result which says the file has certificates associated with it.  
 5. Charlie fetches the certificate(s) and verifies that at some point Alice shared the given file.
 
