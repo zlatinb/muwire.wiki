@@ -16,4 +16,6 @@ Certificates help you make a more informed decision whether to download a file o
 
 ### Under the hood
 
-A certificate is a signed document that contains a timestamp, the name of the file, the hash of the file and the identity of the person signing it.  If the file has a comment, the comment is stored in the certificate as well.  Certificate files are stored in `$HOME/.MuWire/filecerts` and follow the naming convention `<hash of file>_<issuer>_<timestamp>.mwcert`.  You can view the certificates you have issued or imported with the Tools->Certificates menu.  
+A certificate is a signed document that contains a timestamp, the name of the file, the hash of the file and the identity of the person signing it.  If the file has a comment, the comment is stored in the certificate as well.  Because of that, if you change the comment you need to issue the certificate again.  
+
+Certificate files are stored in `$HOME/.MuWire/filecerts` and follow the naming convention `<hash of file>_<issuer>_<timestamp>.mwcert`.  You can view the certificates you have issued or imported with the Tools->Certificates menu.  
