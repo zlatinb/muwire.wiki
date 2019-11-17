@@ -17,6 +17,9 @@ These go in $HOME/.MuWire/MuWire.properties
 * *browseFiles* (true/false) Whether to allow others to browse your files.  Default is true.
 * *totalUploadSlots* (integer) How many uploads to allow overall.  -1 means unlimited.  Default is -1.
 * *uploadSlotsPerUSer* (integer) How many uploads to allow to any given user.  -1 means unlimited.  Default is -1
+* *startChatServer* (true/false) Whether to start the chat server on startup.  Default is false
+* *maxChatConnections* (integer) Maximum number of chat connections to allow.  -1 means unlimited.  Default is -1
+* *advertiseChat* (true/false) Whether to advertise chat ability in search results.  Default is true
 
 ### UI Options
 
