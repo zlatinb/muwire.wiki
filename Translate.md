@@ -7,4 +7,4 @@ Thank you for your interest in translating MuWire!  To help translate MuWire in 
 
 Currently only the MuWire plugin supports translations.  The desktop client will support translations in the future.  Below is a screenshot of the plugin (still under construction)
 
-![MuWire Plugin Screenshot](https://muwire.com/muwire-plugin.png)
+[MuWire Plugin Screenshot](https://muwire.com/muwire-plugin.png)
