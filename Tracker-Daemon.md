@@ -4,7 +4,7 @@ The daemon does not have a GUI, but exposes a JSON-RPC interface.  The methods t
 
 ### Building and running
 
-Checkout the `tracking-server-side` branch and type `./gradlew clean tracker:bootRun`
+Type `./gradlew clean tracker:bootRun`
 
 The first time the daemon runs it will launch a setup wizard which will ask you about the ports of your i2p router, what port and network interface you want to use for the JSON-RPC endpoint.
 
@@ -17,7 +17,11 @@ If everything is fine, you should see a response like
 ```
 {"jsonrpc":"2.0","id":0,"result":{"status":"Running","connections":20,"swarms":0}}
 ```
-
+### How does it work
+The daemon "tracks" hashes of files in two ways:
+1. by issuing queries in the MuWire network
+2. by pinging hosts that may have the file.
+ 
 ### JSON-RPC API
 
 #### "status" 
@@ -49,3 +53,22 @@ curl  -d '{"id":0,"method":"info", "params":["RZnnD8-r1MBWlAKePRYYyudvHSI6naHuNR
 
 ### Spring Boot Attenuator
 mwtrackerd uses Spring Boot and exposes an Attenuator endpoint that shows information such as memory usage, cpu usage and so on.  To find out more google for "Spring Boot Attenuator"
+
+### Configuration options
+
+The configuration for the daemon is split in three files, all of which reside in `$HOME/.mwtrackerd`.  They are:
+
+* `MuWire.properties` - the only property that matters in this file is the `nickname` with which your tracker identifies itself to the MuWire network.
+* `i2p.properties` - i2cp properties to pass to the router, also the host:port of the i2p router to connect to.
+* `tracker.properties` - properties specific to the tracker.  Read below for more information.
+
+In the `tracker.properties` the following properties are currently recognized:
+
+* `tracker.jsonRpc.iface` - the network interface to bind the JSON-RPC endpoint to.
+* `tracker.jsonRpc.port` - the port to listen on for JSON-RPC requests
+* `tracker.swarmParameters.queryInterval` - how often to kick off queries for the tracked files on the MuWire network.  Value is in hours.  Default is 1 hour.
+* `tracker.swarmParameters.pingParallel` - how many hosts to ping at the same time.  Default is 5
+* `tracker.swarmParameters.pingInterval' - do not ping the same host more often than this interval.  Value is in minutes, default is 15.
+* `tracker.swarmParameters.expiry` - how long to wait before declaring a host is dead if it hasn't responded to our pings.  Value is in minutes.  Default is 60
+* `tracker.swarmParameters.pingTimeout` - how long to wait for a response to a ping before counting it as failed.  Value is in seconds, default is 20
+* `tracker.swarmParameters.maxFailures` - do not consider a host to be dead until they have failed to respond to our pings this many times.  Default is 3.
