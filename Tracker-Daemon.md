@@ -38,8 +38,14 @@ curl  -d '{"id":0,"method":"forget", "params":["RZnnD8-r1MBWlAKePRYYyudvHSI6naHu
 {"jsonrpc":"2.0","id":0,"result":true}
 ```
 
-#### "info" (not implemented yet)
-This method will return information about a file that is being tracked, like who are the seeders and who are the leechers.
+#### "info" 
+This method returns information about a file that is being tracked, like who are the seeders and who are the leechers, also how many "unknown" hosts are in the swarm.  Unknown hosts are those who have not been queried yet.
+
+Example use:
+```
+curl  -d '{"id":0,"method":"info", "params":["RZnnD8-r1MBWlAKePRYYyudvHSI6naHuNR2gZ5sHIJQ="]}' http://localhost:12345/tracker
+{"jsonrpc":"2.0","id":0,"result":{"seeders":[],"leechers":[],"unknown":1}}
+```
 
 ### Spring Boot Attenuator
 mwtrackerd uses Spring Boot and exposes an Attenuator endpoint that shows information such as memory usage, cpu usage and so on.  To find out more google for "Spring Boot Attenuator"
