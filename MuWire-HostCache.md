@@ -1,3 +1,7 @@
+The MuWire "Host Cache" is a component that serves as an entry point to the MuWire network.  MuWire nodes ping this component when they do not know of any other MuWire nodes to connect to.  In turn, the HostCache pings back MuWire nodes to verify they are alive.
+
+If you run a HostCache you will help the MuWire network maintain connectivity, and will be able to acquire insights about the network size and topology.
+
 ### Building from source
 
 1. Clone the latest MuWire source code either from github or from gitlab
