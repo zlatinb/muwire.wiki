@@ -23,18 +23,31 @@ downloadLocation=/some/absolute/path
 # default location where to store incomplete files
 incompleteLocation=/another/absolute/path
 
+# I2P tunnel length and quantity
+tunnelLength=3
+tunnelQuantity=4
+
+## Settings for external router
+
 # Host where the I2P or I2Pd router is running
 i2cpHost=127.0.0.1
 
 # I2CP port of the router
 i2cpPort=7654
 
+## Settings for embedded router
+
 # incoming and outgoing bandwidth in KB
 inBw=512
 outBw=256
 
-# I2P tunnel length and quantity
-tunnelLength=3
-tunnelQuantity=4
-```
+# TCP & UDP router port
+i2npTcpPort=<random integer>
+i2npUdpPort=<random integer>
+``` 
 
+# Embedded or external router?
+
+If the I2P or I2Pd router is already packaged for your distribution, you should go with an external router.  To my knowledge Debian and Arch do that.
+
+Otherwise you can opt to use MuWire's embedded router.  Packaging that is a more involved process, to be documented shortly.
