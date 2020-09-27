@@ -10,13 +10,12 @@ docker build -t muwire:latest,muwire:${MUWIRE_VERSION} .
 **Necessary configuration**
 
 Since MuWire will be running in a container, it won't have direct access to the host's localhost.
-By default, it will be configured to use `172.17.0.1` as the target host.
+By default, the wizard will choose `172.17.0.1` as the target host.
 You'll need to open the I2CP port on that interface.
 If you're running I2P on the localhost, navigate to http://localhost:7657/configi2cp and make the necessary changes.
 
 ![](https://github.com/zlatinb/muwire/blob/master/images/i2cp_config.png)
 
-You will then be able to enter that IP and port in the wizard.
 
 **Running**
 ```bash
