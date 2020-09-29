@@ -1,5 +1,12 @@
 Windows installers, MacOS bundles and Linux AppImages can be built using the [muwire-pkg](https://github.com/zlatinb/muwire-pkg) project.  This document describes how to package MuWire for your Linux distribution of choice.
 
+# Disabling language selection
+The first time it starts, MuWire will prompt the user to select a language.  If you want to disable that prompt or hardcode a language of your choice, do:
+```
+echo "locale=en" > $HOME/.MuWire/gui.properties
+```
+Change `en` to whatever language code you want MuWire to display in.
+
 # Disabling updates
 Since your distribution most likely has a package manager that manages updates, you want to disable the in-app update functionality.  Pass the following switch to the java runtime (not as an argument to MuWire):
 
