@@ -20,9 +20,17 @@ The 9 state transition probabilities ( STP ) are adjusted during runtime and ini
 
 We record state transitions in a database histogram and continuously adjust them according to their relative frequency ( non-stationary distribution )
 
-We initially assume that we are in a SUCCESSFUL state.
+A) We take the current state ( initially SUCCESSFUL )
 
-Every subsequent connection attempt is made according to the current STP.
+B) We predict the next connection attempt and initiate it.
+
+C) The result ( observed state ) gets recorded into the db creating a sequence of transition states.
+
+D) We update the current state to be the observed state.
+
+E) Finally we re-calculate the 9 STP's according to their frequency in the db history.
+
+we then start at A) again
 
 The general characteristics of this algorithm are:
 
