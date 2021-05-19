@@ -1,21 +1,21 @@
 The `.zip` distribution of MuWire can be built reproducibly on some platforms.  Reproducible builds give you assurance that the binary you're getting is the same as the one you're building from source.
 
-For example, from commit `b0b129f679de4c9c8800dbd1facf578c0209307c` you should be able to build the exact same `MuWire-0.8.6.zip` file on Windows, Mac and Linux machines if you use JDK 11:
+For example, from tag `muwire-0.8.7` you should be able to build the exact same `MuWire-0.8.7.zip` file on Windows, Mac and Linux machines if you use JDK 11:
 
 ```
 git clone https://github.com/zlatinb/muwire
 cd muwire
-git checkout b0b129f679de4c9c8800dbd1facf578c0209307c
+git checkout muwire-0.8.7
 ./gradlew clean assemble
 ```
 
 Then to verify that the file checksum matches, execute
 ```
-shasum -a 256 gui/build/distributions/MuWire-0.8.6.zip
+shasum -a 256 gui/build/distributions/MuWire-0.8.7.zip
 ```
 The result should be:
 ```
-cd711848687632479ac8920df62211176ad6764e84122f193ee94ad21d252ed0  gui/build/distributions/MuWire-0.8.6.zip
+e2f39e3bda00e07b126b7e0a19eaae08dca07236636ec057571d05afeae6df8c  gui/build/distributions/MuWire-0.8.7.zip
 ```
 
 ### If the checksum doesn't match
