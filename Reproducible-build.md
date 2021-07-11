@@ -21,3 +21,9 @@ e2f39e3bda00e07b126b7e0a19eaae08dca07236636ec057571d05afeae6df8c  gui/build/dist
 ### If the checksum doesn't match
 
 Please open an issue!  Unfortunately I am not able to test on every platform, so it is possible that some combination of system parameters may cause a variation in the build output.
+
+### Tags and checksums
+|Tag|Checksum|
+|---|---|
+|muwire-0.8.7|e2f39e3bda00e07b126b7e0a19eaae08dca07236636ec057571d05afeae6df8c|
+|muwire-0.8.8|7f9bf561b509760e81e76c1a0b72d58d06576cd956f41999925022b7bbfa782a|
