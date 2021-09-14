@@ -1,6 +1,6 @@
 The `.zip` distribution of MuWire can be built reproducibly on some platforms.  Reproducible builds give you assurance that the binary you're getting is the same as the one you're building from source.
 
-For example, from tag `muwire-0.8.7` you should be able to build the exact same `MuWire-0.8.7.zip` file on Windows, Mac and Linux machines if you use JDK 11:
+For example, from tag `muwire-0.8.7` you should be able to build the exact same `MuWire-0.8.7.zip` file on Mac and Linux machines if you use JDK 11:
 
 ```
 git clone https://github.com/zlatinb/muwire
@@ -27,3 +27,4 @@ Please open an issue!  Unfortunately I am not able to test on every platform, so
 |---|---|
 |muwire-0.8.7|e2f39e3bda00e07b126b7e0a19eaae08dca07236636ec057571d05afeae6df8c|
 |muwire-0.8.8|7f9bf561b509760e81e76c1a0b72d58d06576cd956f41999925022b7bbfa782a|
+|muwire-0.8.9|ae29576e4059c56610bd0c657a9f23ad7da6a63b7b4bc0f3066d6c73855250de|
