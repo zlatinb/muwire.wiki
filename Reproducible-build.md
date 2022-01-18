@@ -29,3 +29,4 @@ Please open an issue!  Unfortunately I am not able to test on every platform, so
 |muwire-0.8.8|7f9bf561b509760e81e76c1a0b72d58d06576cd956f41999925022b7bbfa782a|
 |muwire-0.8.9|ae29576e4059c56610bd0c657a9f23ad7da6a63b7b4bc0f3066d6c73855250de|
 |muwire-0.8.10|6991b4918fcc9730dd1d35adbb39b2cb1a30e49be6cdb8d80c9ead1d01ad6566|
+|muwire-0.8.11|5b07bba6c8ed9ad180414592e0acaed5529a9613563eba9648f64611c4ef5af1|
